@@ -1,0 +1,1 @@
+minidote_server2@127.0.0.1,minidote_server3@127.0.0.1,minidote_server1@127.0.0.1
